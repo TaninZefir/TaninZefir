@@ -252,4 +252,182 @@
 
     .item h3 {
       margin: 0 0 8px;
-      font
+      font-size: 17px;
+      color: var(--text);
+    }
+
+    .photo-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fffdfd;
+    }
+
+    .photo-img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .photo-caption {
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .catalog-box {
+      margin-top: 18px;
+      padding: 18px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li { margin-bottom: 8px; }
+
+    .faq-q {
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 14px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-row">
+        <a class="logo" href="#">
+          <img
+            src="logoW.jpg"
+            alt="Логотип Танин Зефир"
+            class="logo-img"
+          />
+          <span class="logo-text">
+            <span class="logo-name">Танин Зефир</span>
+            <span class="logo-sub">зефирная флористика</span>
+          </span>
+        </a>
+        <span class="badge">Алматы • Зефирная студия • Мастер Классы и обучение</span>
+      </div>
+
+      <h1>Танин Зефир — зефирная флористика и сладкие подарки</h1>
+      <p>
+        Кондитерская студия в Алматы: создаем букеты из зефира, сладкие подарочные наборы и обучаем зефирной флористике.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1bkG-XdfMvchpxJ0zxmRi7n-45Z0cVbe4/view?usp=drive_link" target="_blank" rel="noopener">
+          Смотреть полный каталог
+        </a>
+        <a class="btn btn-secondary" href="https://go.2gis.com/mYIj9" target="_blank" rel="noopener">
+          Открыть в 2ГИС и почитать отзывы
+        </a>
+        <a class="btn btn-outline" href="https://www.instagram.com/tanin_zefir_almaty/" target="_blank" rel="noopener">
+          Instagram @tanin_zefir_almaty
+        </a>
+        <a class="btn btn-outline" href="https://wa.me/message/ISRWNT73QPUAD1" target="_blank" rel="noopener">
+          Позвонить: +7 700 456 41 23
+        </a>
+      </div>
+      <div class="wolt-row">
+        <p class="wolt-text">Наша продукция доступна к заказу через Wolt</p>
+        <a class="btn btn-secondary" href="https://wolt.com/ru/kaz/almaty/venue/tanin-zefir" target="_blank" rel="noopener">
+          Заказать на Wolt
+        </a>
+      </div>
+    </header>
+
+    <section id="gallery">
+      <h2>Готовая продукция</h2>
+      <p>Примеры работ и направлений студии. Полный ассортимент доступен по ссылке ниже.</p>
+      <div class="grid">
+        <div class="photo-card">
+          <img src="buket.jpeg" alt="Букет из зефира на заказ в Алматы — Танин Зефир" class="photo-img" />
+          <div class="photo-caption">Букеты из зефира на заказ</div>
+        </div>
+        <div class="photo-card">
+          <img src="boxes.jpeg" alt="Сладкие подарки и наборы из зефира — Танин Зефир" class="photo-img" />
+          <div class="photo-caption">Сладкие подарки и боксы</div>
+        </div>
+        <div class="photo-card">
+          <img src="MK.jpeg" alt="Зефирные цветы и обучение в Алматы — Танин Зефир" class="photo-img" />
+          <div class="photo-caption">Обучение и мастер-классы</div>
+        </div>
+      </div>
+
+      <div class="catalog-box">
+        <div>
+          <strong>Нужен весь ассортимент с вариантами и актуальными позициями?</strong>
+          <p>Перейдите в полный каталог или напишите в Instagram/WhatsApp для подбора под ваш повод.</p>
+        </div>
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1bkG-XdfMvchpxJ0zxmRi7n-45Z0cVbe4/view?usp=drive_link" target="_blank" rel="noopener">
+          Открыть полный каталог
+        </a>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Направления студии</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>Букеты из зефирных цветов</h3>
+          <p>Цветочные композиции из зефира для дней рождений, праздников и особых поводов. Ваш букет точно запомнят!</p>
+        </div>
+        <div class="item">
+          <h3>Сладкие комплименты и корпоративные подарки</h3>
+          <p>Аккуратно оформленные наборы сладостей для вашего мероприятия, которые можно подарить близким, коллегам или партнерам.</p>
+        </div>
+        <div class="item">
+          <h3>Обучение</h3>
+          <p>Практические занятия и обучение созданию зефирных цветов и композиций с нуля.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Адрес и контакты</h2>
+      <ul>
+        <li><strong>Город:</strong> Алматы, Казахстан</li>
+        <li><strong>Адрес:</strong> проспект Абая, 12 (рядом с метро «Абай»)</li>
+        <li><strong>График работы:</strong> Пн–Сб: 11:00–20:00, Вс: по предварительной записи</li>
+        <li><strong>2ГИС (местоположение и отзывы):</strong> <a href="https://go.2gis.com/5vQi5" target="_blank" rel="noopener">Карточка компании на 2ГИС</a></li>
+        <li><strong>Заказ доставки через:</strong> <a href="https://wolt.com/ru/kaz/almaty/venue/tanin-zefir" target="_blank" rel="noopener">Wolt — Танин Зефир</a></li>
+        <li><strong>Телефон / WhatsApp:</strong> +7 700 456 41 23 (<a href="https://wa.me/message/ISRWNT73QPUAD1" target="_blank" rel="noopener">написать в WhatsApp</a>)</li>
+        <li><strong>Instagram:</strong> <a href="https://www.instagram.com/tanin_zefir_almaty/" target="_blank" rel="noopener">@tanin_zefir_almaty</a></li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>Частые вопросы</h2>
+      <p class="faq-q">Где посмотреть полный каталог и примеры готовой продукции?</p>
+      <p>Полный каталог доступен по <a href="https://drive.google.com/file/d/1bkG-XdfMvchpxJ0zxmRi7n-45Z0cVbe4/view?usp=drive_link" target="_blank" rel="noopener">ссылке каталога</a>, а свежие фото работ регулярно публикуются в <a href="https://www.instagram.com/tanin_zefir_almaty/" target="_blank" rel="noopener">Instagram @tanin_zefir_almaty</a>.</p>
+
+      <p class="faq-q">Где посмотреть точное местоположение, график работы и отзывы в Алматы?</p>
+      <p>Студия находится по адресу: проспект Абая, 12, угол ул. Байсеитовой (метро «Абай»). Точную точку на карте, график работы и отзывы можно посмотреть в <a href="https://go.2gis.com/y4Cn7" target="_blank" rel="noopener">2ГИС</a> или уточнить по телефону +7 700 456 41 23.</p>
+    </section>
+
+    <footer>
+      Танин Зефир • Кондитерская студия • город Алматы, проспект Абая, 12 (угол ул. Байсеитовой)
+    </footer>
+  </div>
+</body>
+</html>
